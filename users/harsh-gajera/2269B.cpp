@@ -19,52 +19,20 @@ void solve() {
         cin >> a[i];
     }
     
-    vector<int> results;
+    int freq[9] = {};
     for(int i=0; i<n; i++) {
         int c=0;
         while(1) {
             if(a[i] == 1) {
-                results.push_back(8);
+                freq[8]++;
                 break;
             }
             if(a[i] == 4) {
-                results.push_back(c%8);
+                freq[c%8]++;
                 break;
             }
             a[i] = nextNum(a[i]);
             c++;
-        }
-    }
-    
-    int freq[9] = {};
-    for(int x : results) {
-        switch(x) {
-            case 0:
-            freq[0]++;
-            break;
-            case 1:
-            freq[1]++;
-            break;
-            case 2:
-            freq[2]++;
-            break;
-            case 3:
-            freq[3]++;
-            break;
-            case 4:
-            freq[4]++;
-            break;
-            case 5:
-            freq[5]++;
-            break;
-            case 6:
-            freq[6]++;
-            break;
-            case 7:
-            freq[7]++;
-            break;
-            case 8:
-            freq[8]++;       
         }
     }
     
