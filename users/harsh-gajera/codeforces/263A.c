@@ -14,6 +14,6 @@ int main() {
         }
     }
 
-    printf("%d", abs((x-2) + (y-2)));
+    printf("%d", abs(x-2) + abs(y-2));
     return 0;
 }
