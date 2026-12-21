@@ -10,7 +10,7 @@ void solve() {
         cin >> arr[i];
         arr[i]%2 == 1 ? oddeven.first++ : oddeven.second++ ;
     }
-    if(oddeven == make_pair(1,1) || oddeven == make_pair(0,3)) {
+    if(oddeven == make_pair(1,1) || oddeven == make_pair(3,0)) {
         cout << "Larpity";
         return;
     }
